@@ -1,0 +1,1 @@
+# Adding-support-for-the-NanoPI-R28S-microcomputer-to-the-IPFire-system
